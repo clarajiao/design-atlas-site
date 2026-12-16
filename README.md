@@ -1,7 +1,7 @@
 # Design Atlas
 
-Published website: https://clarajiao.github.io/design-atlas-site/
+Website: https://clarajiao.github.io/design-atlas-site/
 
-This repository contains the generated static website for GitHub Pages.
+Generated automatically from private source revision `d01f58f31bf21bcf161aa1bb3ab1997be71e37e1`.
 
-Source revision: `6d8311a75e22228fd9dc824ae51fb026b1c7cdf1`. The source project is maintained separately.
+Do not edit generated files here; publish changes from the source repository.
